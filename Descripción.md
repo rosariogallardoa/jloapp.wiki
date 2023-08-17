@@ -1,0 +1,1 @@
+Salón de Belleza JLO es una microempresa con el giro de salón de belleza llamado. La propietaria del negocio opera como la estilista principal para los servicios relacionados con la estética del cabello, sin embargo, también ofrece la oportunidad a otros estilistas de prestar otro tipo de servicios como los relacionados a la estética de uñas y pestañas, entre otros
